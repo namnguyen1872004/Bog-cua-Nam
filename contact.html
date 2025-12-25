@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Contact | Minh Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="siteHeader"></div>
+
+    <main class="container section">
+      <h2>Contact</h2>
+
+      <div class="card">
+        <div class="pad">
+          <form id="contactForm" class="grid">
+            <div style="grid-column: span 6">
+              <label>Họ tên</label><br />
+              <input id="name" style="width: 100%" placeholder="Nhập họ tên" />
+            </div>
+
+            <div style="grid-column: span 6">
+              <label>Email</label><br />
+              <input id="email" style="width: 100%" placeholder="Nhập email" />
+            </div>
+
+            <div style="grid-column: span 12">
+              <label>Nội dung</label><br />
+              <textarea
+                id="message"
+                rows="5"
+                style="width: 100%"
+                placeholder="Bạn muốn nhắn gì?"
+              ></textarea>
+            </div>
+
+            <div style="grid-column: span 12" class="controls">
+              <button type="submit">Gửi</button>
+              <span id="status" class="small"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <div id="siteFooter"></div>
+
+    <script src="js/include.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>

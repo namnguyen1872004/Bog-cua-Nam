@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Home | NGUYỄN HOÀI NAM</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header dùng chung -->
+    <div id="siteHeader"></div>
+
+    <!-- About me (index) -->
+    <main class="container section">
+      <section class="about-hero card">
+        <div class="about-wrap">
+          <!-- LEFT: text -->
+          <div class="about-left">
+            <p class="about-kicker">Xin chào 👋</p>
+            <h1 class="about-title">About me</h1>
+
+            <p class="about-sub">
+              Mình là <b>Nguyễn Hoài Nam</b> — sinh viên
+              <b>Công nghệ Thông tin</b>, chuyên ngành
+              <b>Hệ thống Thông tin</b>.
+            </p>
+
+            <p class="about-desc">
+              Mục tiêu của mình là nắm vững nền tảng lập trình và tư duy hệ
+              thống để có thể phát triển các ứng dụng phục vụ quản lý và xử lý
+              dữ liệu hiệu quả. Blog này dùng để lưu lại kiến thức về
+              <b>Java</b>, <b>JavaScript</b> và các chủ đề liên quan.
+            </p>
+
+            <div class="about-actions">
+              <a class="btn primary" href="blog.html">Xem bài viết</a>
+              <a class="btn" href="projects.html">Xem dự án</a>
+              <a class="btn ghost" href="contact.html">Liên hệ</a>
+            </div>
+
+            <div class="about-meta">
+              <span class="chip">Hệ thống thông tin</span>
+              <span class="chip">Java</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Cơ sở dữ liệu</span>
+            </div>
+          </div>
+
+          <!-- RIGHT: one avatar image -->
+          <div class="about-right">
+            <div class="avatar-frame">
+              <img
+                src="assets/images/avatar.jpg"
+                alt="Ảnh đại diện"
+                class="avatar-img"
+              />
+            </div>
+            <p class="small" style="margin-top: 10px"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social icons section (thay cho 3 card dưới) -->
+      <section class="section" style="padding-top: 18px">
+        <div class="card">
+          <div class="pad social-inner">
+            <h3 class="social-title">Kết nối với mình</h3>
+
+            <div class="social-links">
+              <!-- ZALO: đổi link ở href -->
+              <a
+                class="social-btn"
+                href="https://zalo.me/0941969269"
+                target="_blank"
+                rel="noopener"
+                aria-label="Zalo"
+                title="Zalo"
+              >
+                <!-- Simple Zalo icon (SVG) -->
+                <svg viewBox="0 0 64 64" class="social-ico" aria-hidden="true">
+                  <rect x="6" y="6" width="52" height="52" rx="14"></rect>
+                  <path
+                    d="M22 22h20c2 0 3 1 3 3v14c0 2-1 3-3 3H30l-7 6v-6h-1c-2 0-3-1-3-3V25c0-2 1-3 3-3z"
+                    class="social-ico-cut"
+                  ></path>
+                  <path
+                    d="M25 30h14M25 35h10"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                  ></path>
+                  <text
+                    x="32"
+                    y="19"
+                    text-anchor="middle"
+                    font-size="10"
+                    font-weight="800"
+                    fill="currentColor"
+                  >
+                    Z
+                  </text>
+                </svg>
+                <span>Zalo</span>
+              </a>
+
+              <!-- FACEBOOK: đổi link ở href -->
+              <a
+                class="social-btn"
+                href="https://web.facebook.com/share/17vMQhHP28/?mibextid=wwXIfr&_rdc=1&_rdr"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook"
+                title="Facebook"
+              >
+                <!-- Facebook icon (SVG) -->
+                <svg viewBox="0 0 24 24" class="social-ico" aria-hidden="true">
+                  <path
+                    d="M22 12a10 10 0 1 0-11.5 9.9v-7H8v-3h2.5V9.7c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.7-1.6 1.5V12H17l-.5 3h-2.1v7A10 10 0 0 0 22 12z"
+                  ></path>
+                </svg>
+                <span>Facebook</span>
+              </a>
+
+              <!-- GITHUB: đổi link ở href -->
+              <a
+                class="social-btn"
+                href="https://github.com/namnguyen1872004"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub"
+                title="GitHub"
+              >
+                <!-- GitHub icon (SVG) -->
+                <svg viewBox="0 0 24 24" class="social-ico" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.7.5.8 5.6.8 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2.2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1.5 0 .9-1.2.9-2.7.9-4.1.9-4.1-.7-.8-1.2-2-.1-4.1 0 0 .9-1.2 0-2.7 0 0 1-.3 2.8 1.1a9.8 9.8 0 0 1 5.2 0c1.8-1.4 2.8-1.1 2.8-1.1.9 1.5 0 2.7 0 2.7 1.1 2.1.6 3.3-.1 4.1 0 0-.7 1.4-3.9 1.4v2.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.2 5.6 18.3.5 12 .5z"
+                  ></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+
+            <p class="small" style="margin: 10px 0 0">
+              *Nhấn vào icon để mở trang của mình.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer dùng chung -->
+    <div id="siteFooter"></div>
+
+    <script src="js/include.js"></script>
+  </body>
+</html>

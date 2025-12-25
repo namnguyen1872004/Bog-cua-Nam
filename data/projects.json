@@ -1,0 +1,25 @@
+{
+  "projects": [
+    {
+      "name": "Hệ thống quản lý giao hàng trực tuyến (C# + MySQL)",
+      "desc": "Xây dựng hệ thống quản lý giao hàng trực tuyến (C# + MySQL) và giải quyết bài toán tối ưu tuyến đường: sắp xếp thứ tự giao hàng để giảm tổng quãng đường/thời gian di chuyển. Hệ thống hỗ trợ CRUD đơn hàng/điểm giao, tìm kiếm-lọc, lưu dữ liệu trên MySQL và thiết kế theo OOP để dễ mở rộng.",
+      "tech": ["C#", "MySQL", "OOP"],
+
+      "github": "https://github.com/NguyenQuyetThang3003/DoAnCN.git"
+    },
+    {
+      "name": "App Đặt vé xem phim",
+      "desc": "Phát triển ứng dụng đặt vé xem phim bằng Flutter: hiển thị danh sách phim, chi tiết phim, chọn suất chiếu và form đặt vé. Tập trung UI gọn gàng, điều hướng mượt, và định hướng tích hợp REST API để lấy dữ liệu động.",
+      "tech": ["Flutter", "Dart", "REST API"],
+
+      "github": "https://github.com/namnguyen1872004/-n-chuy-n-ng-nh.git"
+    },
+    {
+      "name": "Hệ thống quản lý sân cầu lông ASP.NET Core MVC",
+      "desc": "Xây dựng web quản lý sân cầu lông bằng ASP.NET Core MVC: quản lý sân, lịch đặt sân, khách hàng và hóa đơn. Thiết kế CSDL SQL Server, áp dụng mô hình MVC, OOP và xử lý các nghiệp vụ đặt sân theo từng bước rõ ràng.",
+      "tech": ["C#", "SQL Server", "OOP"],
+
+      "github": "https://github.com/namnguyen1872004/QuanLySanCauLong.git"
+    }
+  ]
+}

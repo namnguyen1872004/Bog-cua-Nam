@@ -1,0 +1,22 @@
+{
+  "certificates": [
+    {
+      "title": "Networking Basics - Cisco Networking Academy",
+      "org": "Cisco Networking Academy",
+      "date": "2025-12",
+      "image": "assets/images/basic.jpg"
+    },
+    {
+      "title": "Java Essentials 1 - Cisco Networking Academy",
+      "org": "Cisco Networking Academy",
+      "date": "2025-12",
+      "image": "assets/images/java11.jpg"
+    },
+    {
+      "title": "JavaScript Essentials 2 - Cisco Networking Academy",
+      "org": "Cisco Networking Academy",
+      "date": "2025-12",
+      "image": "assets/images/java2.jpg"
+    }
+  ]
+}

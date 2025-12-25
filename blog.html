@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Blog | Minh Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header dùng chung -->
+    <div id="siteHeader"></div>
+
+    <main class="container section">
+      <!-- Tiêu đề + bộ lọc -->
+      <header class="blog-head">
+        <div>
+          <h1 class="blog-title">Blog</h1>
+          <p class="blog-sub">
+            Chia sẻ kiến thức lập trình Java & JavaScript. Chọn chủ đề hoặc tìm
+            kiếm để lọc bài viết.
+          </p>
+        </div>
+
+        <div class="blog-tools">
+          <input
+            id="q"
+            type="search"
+            placeholder="Tìm bài viết (tiêu đề / tag)..."
+          />
+          <select id="topic" aria-label="Chọn chủ đề">
+            <option value="all">Tất cả</option>
+            <option value="java">Java</option>
+            <option value="js">JavaScript</option>
+          </select>
+          <button id="reset" class="btn ghost" type="button">Reset</button>
+        </div>
+      </header>
+
+      <!-- Grid card (3 cột) -->
+      <ul id="postGrid" class="blog-grid"></ul>
+    </main>
+
+    <!-- Footer dùng chung -->
+    <div id="siteFooter"></div>
+
+    <script src="js/include.js"></script>
+    <script src="js/blog.js"></script>
+  </body>
+</html>

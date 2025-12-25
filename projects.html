@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dự án | Minh Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header dùng chung -->
+    <div id="siteHeader"></div>
+
+    <main class="container section">
+      <section class="proj-head card">
+        <div class="proj-head-inner">
+          <div>
+            <p class="proj-kicker">PROJECTS</p>
+            <h1 class="proj-title">Dự án</h1>
+            <p class="proj-sub">
+              Các dự án mình đã làm/đang làm. Mỗi dự án có mô tả ngắn và nút mở
+              GitHub repo.
+            </p>
+          </div>
+          <div class="proj-head-actions">
+            <a class="btn primary" href="profile.html">Profile</a>
+            <a class="btn ghost" href="contact.html">Contact</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- JS sẽ render dự án vào đây -->
+      <section id="projectsWrap" class="grid proj-grid"></section>
+
+      <p class="small" style="margin-top: 12px">
+        *Muốn thêm/sửa dự án: chỉnh trong <b>data/projects.json</b>.
+      </p>
+    </main>
+
+    <!-- Footer dùng chung -->
+    <div id="siteFooter"></div>
+
+    <script src="js/include.js"></script>
+    <script src="js/projects.js"></script>
+  </body>
+</html>

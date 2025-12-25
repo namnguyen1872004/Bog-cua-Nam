@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bài viết | Minh Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body class="blog-dark">
+    <div id="siteHeader"></div>
+
+    <main class="container section">
+      <div class="card">
+        <div class="pad">
+          <a class="link-btn" href="blog.html">← Quay lại Blog</a>
+
+          <div id="loadingState" class="empty-state" style="margin-top: 14px">
+            <div class="empty-dot"></div>
+            <h3>Đang tải bài viết...</h3>
+            <p>Vui lòng chờ một chút.</p>
+          </div>
+
+          <div
+            id="errorState"
+            class="empty-state"
+            hidden
+            style="margin-top: 14px"
+          >
+            <div class="empty-dot"></div>
+            <h3>Không tìm thấy bài viết</h3>
+            <p>
+              Bài viết không tồn tại hoặc link bị sai. Bạn có thể quay lại Blog
+              để chọn bài khác.
+            </p>
+          </div>
+
+          <article id="postWrap" hidden style="margin-top: 14px">
+            <header class="post-head">
+              <div>
+                <h1 class="post-title" id="postTitle"></h1>
+                <p class="post-main" id="postExcerpt"></p>
+                <p class="post-main" id="postMeta"></p>
+              </div>
+
+              <div class="post-actions">
+                <button class="link-btn" id="copyLink" type="button">
+                  Copy link
+                </button>
+              </div>
+            </header>
+
+            <div class="post-content" id="postContent"></div>
+
+            <div class="proj-tags" id="postTags" style="margin-top: 14px"></div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <div id="siteFooter"></div>
+
+    <script src="js/include.js"></script>
+    <script src="js/post.js"></script>
+  </body>
+</html>

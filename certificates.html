@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chứng chỉ | Minh Blog</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header dùng chung -->
+    <div id="siteHeader"></div>
+
+    <main class="container section cert-page">
+      <header class="cert-head">
+        <div>
+          <h1 class="cert-title">Chứng chỉ</h1>
+          <p class="cert-sub">Nhấn vào ảnh để phóng to.</p>
+        </div>
+      </header>
+
+      <section class="cert-grid" id="certWrap"></section>
+
+      <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">
+          ✕
+        </button>
+        <img class="lightbox-img" id="lightboxImg" alt="Xem chứng chỉ" />
+      </div>
+    </main>
+
+    <!-- Footer dùng chung -->
+    <div id="siteFooter"></div>
+
+    <script src="js/include.js"></script>
+    <script src="js/certificates.js"></script>
+  </body>
+</html>
