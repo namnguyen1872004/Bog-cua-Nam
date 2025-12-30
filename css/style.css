@@ -343,10 +343,13 @@ hr.sep {
   background: #fff;
 }
 
+/* ✅ FIX: ưu tiên phần đầu (không cắt mất đầu) */
 .avatar-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% 0%;
+  display: block;
 }
 
 /* Social */
@@ -454,10 +457,13 @@ hr.sep {
   margin-bottom: 14px;
 }
 
+/* ✅ FIX: ưu tiên phần đầu (không cắt mất đầu) */
 .profile-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 50% 0%;
+  display: block;
 }
 
 .profile-name {
@@ -679,6 +685,11 @@ hr.sep {
 
 .dots {
   display: none;
+}
+
+/* ✅ THÊM: gọn hơn khi gộp kỹ năng (progress + chip) ở sidebar */
+.profile-left .profile-block .chips {
+  margin-top: 10px;
 }
 
 /* =========================================================
